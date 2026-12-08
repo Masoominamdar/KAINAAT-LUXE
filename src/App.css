@@ -1,0 +1,149 @@
+/* Main application */
+.app {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Product section */
+#products {
+  scroll-margin-top: 25px;
+}
+
+/* Home page container */
+.home-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 65px 5%;
+}
+
+/* Small section label */
+.section-eyebrow {
+  margin-bottom: 12px;
+
+  text-align: center;
+  color: #b88a55;
+
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+/* Main heading */
+.home-page > h1 {
+  margin-bottom: 14px;
+
+  text-align: center;
+  color: #652c42;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: normal;
+}
+
+/* Subtitle */
+.home-subtitle {
+  margin-bottom: 45px;
+
+  text-align: center;
+  color: #98788a;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Collection heading */
+.section-title {
+  margin-bottom: 25px;
+
+  color: #652c42;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: normal;
+}
+
+/* Product grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Loading and error messages */
+.status-message {
+  padding: 60px 20px;
+
+  text-align: center;
+  color: #702b49;
+}
+
+/* Tablet layout */
+@media (max-width: 1000px) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+/* Small tablet layout */
+@media (max-width: 750px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .home-page {
+    padding: 45px 4%;
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 450px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-page {
+    padding: 35px 18px;
+  }
+
+  .home-subtitle {
+    font-size: 14px;
+  }
+}
+
+/* DAY 4: Search and category filter */
+
+.no-products {
+  padding: 45px 20px;
+  text-align: center;
+  color: #98788a;
+}
+
+.no-products > p:first-child {
+  margin-bottom: 10px;
+  color: #a34f72;
+  font-size: 42px;
+}
+
+.no-products h3 {
+  margin-bottom: 10px;
+  color: #652c42;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 25px;
+  font-weight: normal;
+}
+
+.no-products button {
+  margin-top: 20px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 5px;
+  background: #702b49;
+  color: #fff;
+  cursor: pointer;
+}
+
+.no-products button:hover {
+  background: #a34f72;
+}

@@ -1,0 +1,344 @@
+/* Main navbar container */
+.navbar {
+  width: 100%;
+  min-height: 130px;
+  padding: 20px 5.5%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  background-color: #fffaf8;
+  border-bottom: 1px solid #f3e5e3;
+}
+
+/* Brand section */
+.brand {
+  min-width: 300px;
+  text-align: center;
+  color: #652c42;
+}
+
+/* Crown above the logo */
+.brand-crown {
+  font-size: 34px;
+  line-height: 1;
+  margin-bottom: 5px;
+}
+
+/* Brand name */
+.brand-name {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 29px;
+  font-weight: normal;
+  letter-spacing: 5px;
+}
+
+/* Tagline container */
+.brand-tagline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+/* Tagline text */
+.brand-tagline p {
+  margin: 0;
+  font-size: 12px;
+  font-style: italic;
+  letter-spacing: 2px;
+  color: #966879;
+}
+
+/* Gold lines around tagline */
+.brand-tagline span {
+  width: 25px;
+  height: 1px;
+  background-color: #c29a66;
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Individual navigation link */
+.nav-link {
+  position: relative;
+  padding: 12px 0;
+
+  color: #714153;
+  font-size: 16px;
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition: color 0.2s ease;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  color: #b16b85;
+}
+
+/* Active navigation link */
+.nav-link.active {
+  font-weight: 600;
+}
+
+/* Gold line under active link */
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+
+  left: 0;
+  bottom: 0;
+
+  width: 100%;
+  height: 2px;
+
+  background-color: #bd945e;
+}
+
+/* Search and profile container */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Search box */
+.search-box {
+  width: 300px;
+  min-height: 48px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 0 16px;
+
+  border: 1px solid #f0d9dc;
+  border-radius: 30px;
+  background-color: #fffaf9;
+}
+
+/* Search icon */
+.search-icon {
+  font-size: 25px;
+  color: #986b7c;
+}
+
+/* Search input */
+.search-box input {
+  width: 100%;
+  min-width: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  font-family: inherit;
+  font-size: 13px;
+  color: #652c42;
+}
+
+/* Search placeholder */
+.search-box input::placeholder {
+  color: #b58d99;
+}
+
+/* Profile button */
+.profile-button {
+  width: 48px;
+  height: 48px;
+
+  flex-shrink: 0;
+
+  border: none;
+  border-radius: 50%;
+
+  background-color: #f7e4e5;
+  color: #652c42;
+
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Tablet layout */
+@media (max-width: 1200px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px 35px;
+  }
+
+  .brand {
+    min-width: 250px;
+  }
+
+  .nav-links {
+    gap: 22px;
+  }
+
+  .nav-actions {
+    gap: 18px;
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 650px) {
+  .navbar {
+    padding: 22px 16px;
+  }
+
+  .brand {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .brand-name {
+    font-size: 25px;
+    letter-spacing: 3px;
+  }
+
+  .nav-links {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+  }
+
+  .nav-link {
+    font-size: 14px;
+  }
+
+  .nav-actions {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .search-box {
+    width: 100%;
+    flex: 1;
+  }
+
+  .profile-button {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* Shopping bag link */
+.nav-links .nav-link {
+  text-decoration: none;
+}
+
+.nav-links .nav-link:hover {
+  color: #a34f72;
+}
+
+/* ========================================
+   DAY 8: RESPONSIVE NAVBAR
+   KAINAAT LUXE
+======================================== */
+
+/* Tablet screens */
+@media screen and (max-width: 1024px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 14px 4%;
+  }
+
+  .brand {
+    flex-shrink: 0;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .search-box {
+    max-width: 220px;
+  }
+
+  .search-box input {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+/* Mobile screens */
+@media screen and (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding: 16px 5%;
+  }
+
+  .brand {
+    text-align: center;
+    width: 100%;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    gap: 10px 16px;
+  }
+
+  .nav-link {
+    font-size: 13px;
+  }
+
+  .nav-actions {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .search-box {
+    flex: 1;
+    max-width: 320px;
+  }
+
+  .search-box input {
+    width: 100%;
+    font-size: 13px;
+  }
+
+  .profile-button {
+    flex-shrink: 0;
+  }
+}
+
+/* Very small mobile screens */
+@media screen and (max-width: 380px) {
+  .nav-links {
+    gap: 8px 12px;
+  }
+
+  .nav-link {
+    font-size: 12px;
+  }
+
+  .search-box input {
+    font-size: 12px;
+  }
+}

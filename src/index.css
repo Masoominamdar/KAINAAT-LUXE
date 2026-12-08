@@ -1,0 +1,20 @@
+/* Apply consistent sizing to all elements. */
+* {
+  box-sizing: border-box;
+}
+
+/* Set the basic page appearance. */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff8fa;
+  color: #51263b;
+}
+
+/* Remove default heading spacing where needed. */
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}

@@ -1,0 +1,338 @@
+/* =========================================
+   KAINAAT LUXE — RESPONSIVE HERO SECTION
+========================================= */
+
+/* Main hero banner */
+.hero {
+  display: grid;
+  grid-template-columns: 43% 57%;
+  width: 100%;
+  height: clamp(420px, 43vw, 580px);
+  min-height: 0;
+  overflow: hidden;
+  background-color: #f9eae6;
+}
+
+/* Left side: Text content */
+.hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+  padding: 40px 8% 40px 10.5%;
+}
+
+/* Small uppercase heading */
+.hero-eyebrow {
+  margin-bottom: 22px;
+  color: #b4844f;
+  font-size: 14px;
+  letter-spacing: 2.5px;
+  line-height: 1.6;
+}
+
+/* Main heading */
+.hero-title {
+  margin: 0 0 24px;
+  color: #622b40;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 4.5vw, 76px);
+  font-weight: normal;
+  line-height: 1.08;
+}
+
+/* Gold italic words */
+.hero-title span {
+  color: #b88a55;
+  font-style: italic;
+}
+
+/* Description */
+.hero-description {
+  max-width: 470px;
+  margin-bottom: 24px;
+  color: #805d69;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* Explore Collection button */
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  min-height: 54px;
+  max-width: 100%;
+  padding: 0 22px;
+  background-color: #6a2944;
+  border: 1px solid #6a2944;
+  border-radius: 3px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1.2px;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* Button hover */
+.hero-button:hover {
+  background-color: #853957;
+  transform: translateY(-2px);
+}
+
+/* Arrow */
+.hero-button span {
+  font-size: 22px;
+}
+
+/* Decorative note */
+.hero-note {
+  margin-top: 20px;
+  margin-bottom: 0;
+  color: #b48650;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* Right side: Image container */
+.hero-image-wrapper {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Hero image */
+.hero-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: cover;
+  object-position: center;
+}
+
+
+/* =========================================
+   MEDIUM LAPTOPS
+========================================= */
+
+@media (min-width: 901px) and (max-width: 1200px) {
+  .hero {
+    height: clamp(420px, 45vw, 520px);
+    grid-template-columns: 45% 55%;
+  }
+
+  .hero-content {
+    padding-left: 7%;
+    padding-right: 5%;
+  }
+
+  .hero-title {
+    font-size: clamp(36px, 4vw, 52px);
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .hero-eyebrow {
+    font-size: 11px;
+    letter-spacing: 1.8px;
+  }
+
+  .hero-button {
+    gap: 15px;
+    padding: 0 16px;
+    font-size: 11px;
+  }
+
+  .hero-note {
+    font-size: 14px;
+  }
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .hero {
+    grid-template-columns: 48% 52%;
+    height: clamp(350px, 52vw, 450px);
+  }
+
+  .hero-content {
+    padding: 25px 12px 25px 7%;
+  }
+
+  .hero-eyebrow {
+    margin-bottom: 14px;
+    font-size: 10px;
+    letter-spacing: 1.2px;
+  }
+
+  .hero-title {
+    margin-bottom: 16px;
+    font-size: clamp(28px, 4.2vw, 38px);
+  }
+
+  .hero-description {
+    margin-bottom: 16px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .hero-button {
+    gap: 10px;
+    min-height: 42px;
+    padding: 0 10px;
+    font-size: 9px;
+    letter-spacing: 0.4px;
+  }
+
+  .hero-button span {
+    font-size: 17px;
+  }
+
+  .hero-note {
+    margin-top: 12px;
+    font-size: 12px;
+  }
+}
+
+
+/* =========================================
+   MOBILE — COMPACT EDITORIAL LAYOUT
+========================================= */
+
+@media (max-width: 600px) {
+  .hero {
+    grid-template-columns: 56% 44%;
+    align-items: center;
+    height: auto;
+    min-height: 0;
+    padding: 16px 10px 16px 0;
+  }
+
+  /* Compact text section */
+  .hero-content {
+    justify-content: center;
+    padding: 14px 8px 14px 12px;
+  }
+
+  .hero-eyebrow {
+    margin-bottom: 10px;
+    font-size: 8px;
+    letter-spacing: 0.7px;
+    line-height: 1.5;
+  }
+
+  .hero-title {
+    margin-bottom: 12px;
+    font-size: clamp(21px, 5.8vw, 29px);
+    line-height: 1.12;
+  }
+
+  .hero-description {
+    margin-bottom: 14px;
+    font-size: 11px;
+    line-height: 1.55;
+  }
+
+  .hero-button {
+    justify-content: center;
+    align-self: flex-start;
+    gap: 5px;
+    min-height: 35px;
+    padding: 0 7px;
+    font-size: 8px;
+    letter-spacing: 0;
+    line-height: 1.4;
+  }
+
+  .hero-button span {
+    font-size: 14px;
+  }
+
+  .hero-note {
+    margin-top: 11px;
+    font-size: 9px;
+    line-height: 1.5;
+  }
+
+  /* Portrait-shaped image */
+  .hero-image-wrapper {
+    width: 100%;
+    height: clamp(190px, 52vw, 300px);
+    min-height: 0;
+    overflow: hidden;
+    border-radius: 48% 48% 8px 8px;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    object-position: 60% center;
+  }
+}
+
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .hero {
+    grid-template-columns: 56% 44%;
+    padding: 12px 7px 12px 0;
+  }
+
+  .hero-content {
+    padding: 10px 6px 10px 9px;
+  }
+
+  .hero-eyebrow {
+    font-size: 7px;
+    letter-spacing: 0.4px;
+  }
+
+  .hero-title {
+    font-size: 20px;
+  }
+
+  .hero-description {
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  .hero-button {
+    gap: 3px;
+    min-height: 32px;
+    padding: 0 5px;
+    font-size: 7px;
+  }
+
+  .hero-note {
+    font-size: 8px;
+  }
+
+  .hero-image-wrapper {
+    height: 190px;
+    border-radius: 48% 48% 7px 7px;
+  }
+}

@@ -1,0 +1,164 @@
+.product-details-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 35px 5% 70px;
+}
+
+.back-button {
+  margin-bottom: 30px;
+  padding: 10px 0;
+  border: none;
+  background: transparent;
+  color: #702b49;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  color: #a34f72;
+}
+
+.product-details-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+  padding: 40px;
+  border: 1px solid #f0dce4;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 30px rgba(112, 43, 73, 0.06);
+}
+
+.details-image-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  padding: 20px;
+  background: #fff9fb;
+  border-radius: 10px;
+}
+
+.details-image-box img {
+  width: 100%;
+  height: 360px;
+  object-fit: contain;
+}
+
+.details-category {
+  margin-bottom: 12px;
+  color: #a47789;
+  font-size: 13px;
+  text-transform: capitalize;
+}
+
+.details-info h1 {
+  margin-bottom: 18px;
+  color: #652c42;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(25px, 3vw, 38px);
+  font-weight: normal;
+  line-height: 1.35;
+}
+
+.details-rating {
+  margin-bottom: 18px;
+  color: #b88a55;
+  font-size: 15px;
+}
+
+.details-rating span {
+  color: #98788a;
+}
+
+.details-price {
+  margin-bottom: 20px;
+  color: #9b4568;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.details-description {
+  margin-bottom: 28px;
+  color: #806675;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.details-add-button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 5px;
+  background: #702b49;
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.details-add-button:hover {
+  background: #a34f72;
+}
+
+.details-status {
+  padding: 60px 20px;
+  text-align: center;
+  color: #702b49;
+}
+
+@media (max-width: 750px) {
+  .product-details-card {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 22px;
+  }
+
+  .details-image-box {
+    min-height: 280px;
+  }
+
+  .details-image-box img {
+    height: 250px;
+  }
+}
+
+/* ========================================
+   DAY 8: RESPONSIVE PRODUCT DETAILS
+======================================== */
+
+@media screen and (max-width: 768px) {
+  .product-details {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 24px 5%;
+  }
+
+  .product-details img {
+    max-width: 100%;
+    max-height: 380px;
+    object-fit: contain;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .product-details {
+    padding: 20px 4%;
+  }
+
+  .product-details h1 {
+    font-size: 24px;
+  }
+
+  .product-details p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .product-details button {
+    width: 100%;
+  }
+}

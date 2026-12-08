@@ -1,0 +1,284 @@
+/* =========================================
+   KAINAAT LUXE — CHECKOUT PAGE
+========================================= */
+
+.checkout-page {
+  min-height: 100vh;
+  padding: 55px 7%;
+  background: #fff9fb;
+  color: #622b40;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.checkout-heading {
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.checkout-eyebrow {
+  margin-bottom: 10px;
+  color: #b4844f;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.checkout-heading h1 {
+  margin: 0 0 12px;
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: normal;
+}
+
+.checkout-heading > p:last-child {
+  color: #805d69;
+  font-size: 15px;
+}
+
+.checkout-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.9fr);
+  align-items: start;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.checkout-form,
+.checkout-summary {
+  padding: 28px;
+  border: 1px solid #f0dce3;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(98, 43, 64, 0.05);
+}
+
+.checkout-section + .checkout-section {
+  margin-top: 30px;
+}
+
+.checkout-section h2,
+.checkout-summary h2 {
+  margin: 0 0 22px;
+  color: #622b40;
+  font-size: 22px;
+  font-weight: normal;
+}
+
+.checkout-section label {
+  display: block;
+  margin: 16px 0 7px;
+  color: #805d69;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+.checkout-section input,
+.checkout-section textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #ead5dd;
+  border-radius: 5px;
+  outline: none;
+  background: #fffafb;
+  color: #622b40;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.checkout-section input:focus,
+.checkout-section textarea:focus {
+  border-color: #a34f72;
+  box-shadow: 0 0 0 3px rgba(163, 79, 114, 0.09);
+}
+
+.checkout-section textarea {
+  resize: vertical;
+}
+
+.checkout-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.checkout-form-row > div {
+  min-width: 0;
+}
+
+.checkout-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 25px;
+  padding: 12px 18px;
+  border: 1px solid #6a2944;
+  border-radius: 4px;
+  background: #6a2944;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.checkout-button:hover {
+  background: #853957;
+}
+
+.checkout-disclaimer {
+  color: #927783;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.checkout-summary {
+  position: sticky;
+  top: 20px;
+}
+
+.checkout-items {
+  display: grid;
+  gap: 18px;
+}
+
+.checkout-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #f0e2e7;
+}
+
+.checkout-item img {
+  width: 72px;
+  height: 85px;
+  flex-shrink: 0;
+  border-radius: 5px;
+  background: #fff5f7;
+  object-fit: contain;
+}
+
+.checkout-item-info {
+  min-width: 0;
+}
+
+.checkout-item-info h3 {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0 0 8px;
+  color: #622b40;
+  font-size: 14px;
+  font-weight: normal;
+  line-height: 1.4;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.checkout-item-info p {
+  margin: 4px 0;
+  color: #805d69;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+}
+
+.checkout-total-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 18px;
+  color: #805d69;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.checkout-grand-total {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #ead5dd;
+  color: #622b40;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+}
+
+.checkout-edit-link {
+  display: inline-block;
+  margin-top: 25px;
+  color: #853957;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.checkout-edit-link:hover {
+  text-decoration: underline;
+}
+
+.checkout-empty {
+  display: flex;
+  min-height: 55vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  background: #fff9fb;
+  color: #622b40;
+  text-align: center;
+}
+
+.checkout-empty h2 {
+  font-weight: normal;
+}
+
+.checkout-empty p {
+  color: #805d69;
+  line-height: 1.6;
+}
+
+/* Tablet and mobile */
+@media (max-width: 800px) {
+  .checkout-page {
+    padding: 35px 5%;
+  }
+
+  .checkout-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .checkout-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 480px) {
+  .checkout-page {
+    padding: 28px 15px;
+  }
+
+  .checkout-form,
+  .checkout-summary {
+    padding: 20px 16px;
+  }
+
+  .checkout-form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .checkout-heading h1 {
+    font-size: 30px;
+  }
+
+  .checkout-item img {
+    width: 62px;
+    height: 75px;
+  }
+}
